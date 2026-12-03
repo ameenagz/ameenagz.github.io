@@ -53,11 +53,11 @@
     --ink:#102033;
     --steel:#55627A;
     --rule:#D6DDE7;
-    --accent:#14B8A6;
-    --blue:#1D4ED8;
+    --accent:#E0A84E;
+    --blue:#2456A6;
     --paper-rgb:246,248,251;
     --ink-rgb:16,32,51;
-    --accent-rgb:20,184,166;
+    --accent-rgb:224,168,78;
 
     --sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
     --serif:'Source Serif 4',Georgia,serif;
@@ -112,7 +112,7 @@
   .on-ink :focus-visible{outline-color:var(--accent)}
 
   .mono{
-    font-family:var(--mono);
+    font-family:var(--sans);
     font-variant-numeric:tabular-nums;
     letter-spacing:-0.005em;
   }
@@ -259,7 +259,7 @@
   .statement{padding-block:clamp(4.5rem,12vh,7.5rem)}
   .statement-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(2.5rem,6vw,3.5rem)}
   @media (min-width:960px){
-    .statement-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(3rem,6vw,6rem);align-items:center}
+    .statement-grid{max-width:52rem}
   }
   .statement p{
     font-size:var(--step-2);font-weight:500;
@@ -495,7 +495,7 @@
   @media (min-width:760px){
     .srow{grid-template-columns:15rem 1fr;gap:2rem;align-items:baseline}
   }
-  .srow-key{font-family:var(--mono);font-size:var(--step--1);color:var(--steel)}
+  .srow-key{font-size:var(--step--1);font-weight:600;color:var(--ink)}
   .srow-val{display:flex;flex-wrap:wrap;gap:0.35rem 0.5rem}
   .srow-val li{font-size:var(--step-0);line-height:1.35}
   .srow-val li::after{content:",";color:var(--steel)}
@@ -521,7 +521,7 @@
   }
   .deg-sub span{display:block}
   .cert{font-size:var(--step-0)}
-  .cert-yr{font-family:var(--mono);font-size:var(--step--1);color:var(--steel);margin-left:0.6rem}
+  .cert-yr{font-size:var(--step--1);color:var(--steel);margin-left:0.6rem}
 
   /* ---------- contact ---------- */
   .contact{background:var(--ink);color:var(--paper);padding-block:clamp(5rem,16vh,9rem)}
@@ -652,28 +652,6 @@
     <h2 class="sr-only" id="statement-h">Profile</h2>
     <div class="statement-grid">
       <p data-split="word">AI-Enabled Java Full Stack Developer at Revature, building full stack applications with Java, Spring Boot and Angular, with a background in QA and data and an M.S. in Information Systems (Data Science).</p>
-      <ul id="stats" class="stat-grid" aria-label="Selected figures">
-        <li class="stat">
-          <span class="stat-rule" aria-hidden="true"></span>
-          <span class="stat-num" data-count="500000" data-dec="0" data-suffix="+">500,000+</span>
-          <span class="stat-label">clinical trial records structured in PostgreSQL</span>
-        </li>
-        <li class="stat">
-          <span class="stat-rule" aria-hidden="true"></span>
-          <span class="stat-num" data-count="28800" data-dec="0" data-suffix="">28,800</span>
-          <span class="stat-label">records in the survival analysis cohort</span>
-        </li>
-        <li class="stat">
-          <span class="stat-rule" aria-hidden="true"></span>
-          <span class="stat-num" data-count="25" data-dec="0" data-suffix="%">25%</span>
-          <span class="stat-label">vacancy reduction for a property management client</span>
-        </li>
-        <li class="stat">
-          <span class="stat-rule" aria-hidden="true"></span>
-          <span class="stat-num" data-count="3.91" data-dec="2" data-suffix="">3.91</span>
-          <span class="stat-label">graduate GPA</span>
-        </li>
-      </ul>
     </div>
   </section>
 
@@ -892,35 +870,35 @@
     <div class="schema">
 
       <div class="srow">
-        <p class="srow-key">software_engineering</p>
+        <p class="srow-key">Software Engineering</p>
         <ul class="srow-val">
           <li>Java</li><li>object-oriented programming</li><li>Spring Boot</li><li>Angular</li><li>Git and GitHub</li><li>AI-assisted development</li>
         </ul>
       </div>
 
       <div class="srow">
-        <p class="srow-key">databases_and_languages</p>
+        <p class="srow-key">Databases & Languages</p>
         <ul class="srow-val">
           <li>SQL</li><li>PostgreSQL</li><li>MySQL</li><li>SQL Server</li><li>SQLite</li><li>Python (pandas, NumPy)</li>
         </ul>
       </div>
 
       <div class="srow">
-        <p class="srow-key">analysis_and_reporting</p>
+        <p class="srow-key">Analysis & Reporting</p>
         <ul class="srow-val">
           <li>Power BI</li><li>Tableau</li><li>Excel (pivot tables, lookups)</li><li>Matplotlib</li><li>Seaborn</li><li>survival analysis</li>
         </ul>
       </div>
 
       <div class="srow">
-        <p class="srow-key">data_handling</p>
+        <p class="srow-key">Data Handling</p>
         <ul class="srow-val">
           <li>data cleaning</li><li>data validation</li><li>schema design</li><li>preprocessing</li><li>root-cause analysis</li><li>Encompass CRM</li>
         </ul>
       </div>
 
       <div class="srow">
-        <p class="srow-key">qa_and_tools</p>
+        <p class="srow-key">QA & Tools</p>
         <ul class="srow-val">
           <li>Git</li><li>Bitbucket</li><li>Jupyter</li><li>Asana</li><li>test case execution</li><li>defect documentation</li>
         </ul>
@@ -999,7 +977,7 @@
   var ctx = canvas.getContext('2d');
   var base = document.createElement('canvas'), bctx = base.getContext('2d');
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var TEAL = '45,212,191', MINT = '204,251,241', DOT = '226,232,240';
+  var TEAL = '224,168,78', MINT = '248,228,190', DOT = '226,232,240';
   var data, pts = [], routes = [], cum = [], total = 0, maxN = 1;
   var riders = [], pulses = [], W = 0, H = 0, dpr = 1, running = false, visible = true, last = 0;
 
