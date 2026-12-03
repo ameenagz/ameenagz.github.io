@@ -1,6 +1,6 @@
 # ameenagz.github.io
 
-Personal portfolio of **Ameen Aghazadeh**, data analyst. Live at **https://ameenagz.github.io**.
+Personal portfolio of **Ameen Aghazadeh**, AI-Enabled Java Full Stack Developer. Live at **https://ameenagz.github.io**.
 
 ## Projects
 
